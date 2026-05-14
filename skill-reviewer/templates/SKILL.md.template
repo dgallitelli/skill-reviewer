@@ -1,0 +1,39 @@
+---
+name: my-skill-name
+description: Use when [specific triggering condition]; symptoms include [...]; not for [counter-cases]
+license: MIT
+---
+
+# My Skill Name
+
+One-paragraph summary of what this skill does and what it does *not* cover.
+
+## When to use
+
+- Concrete trigger 1
+- Concrete trigger 2
+
+**Do NOT use** for [unrelated case], [overlapping skill], or as a substitute for [runtime tool].
+
+## Workflow
+
+1. Step one — what to do, with the exact command if relevant.
+2. Step two — what to verify before continuing.
+3. Step three — output contract.
+
+## Quick reference
+
+| Need | Path |
+|---|---|
+| Most-common operation | `scripts/run.py` |
+| Detailed reference | `references/details.md` |
+
+## Common mistakes
+
+| Pattern | Why it fails | Fix |
+|---|---|---|
+| Example bad pattern | Reason | Concrete fix |
+
+## Output contract
+
+What the skill produces. Format, fields, units.
